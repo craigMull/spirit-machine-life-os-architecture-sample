@@ -78,7 +78,7 @@ bash .monitor/scripts/daily-pulse.sh
   - [[some-wiki-page]]
 ```
 
-Every project and area folder gets one. Resources and archive don't need them.
+Every project and area folder gets one. Resources and archive get container-level AGENTS.md (listing their subfolders), but individual resource and archive folders don't need per-folder manifests.
 
 ## License
 
